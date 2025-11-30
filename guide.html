@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MX Академия - Советы начинающим мотокросс</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MX</div>
+                <span>MX Академия</span>
+            </a>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="guide.html" class="active">Советы</a></li>
+                    <li><a href="history.html">История</a></li>
+                    <li><a href="models.html">Модели</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="nav-btn">Войти</a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 60vh; background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.6) 100%), url('https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=1920') center/cover no-repeat;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Советы начинающим <span>мотокросс</span></h1>
+                <p>Ваш путеводитель в мир мотокросса: от первых шагов до уверенной езды. Узнайте основы тренировок, технику безопасности и важные рекомендации.</p>
+                <a href="#training" class="btn btn-primary">Начать обучение</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="training" class="news-section">
+        <div class="container">
+            <h2 class="section-title">Основы <span>Тренировок</span></h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500" alt="Физическая подготовка">
+                    </div>
+                    <div class="card-content">
+                        <h3>Физическая Подготовка</h3>
+                        <p>Узнайте, как подготовить тело к нагрузкам мотокросса с помощью упражнений на выносливость и координацию.</p>
+                        <a href="#" class="card-link">Читать далее →</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500" alt="Освоение мотоцикла">
+                    </div>
+                    <div class="card-content">
+                        <h3>Освоение Мотоцикла</h3>
+                        <p>Подробная программа по управлению мотоциклом: от старта, торможения, поворотов до правильных позиций.</p>
+                        <a href="#" class="card-link">Читать далее →</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=500" alt="Психологическая устойчивость">
+                    </div>
+                    <div class="card-content">
+                        <h3>Психологическая Устойчивость</h3>
+                        <p>Развитие ментальной подготовки: концентрация и преодоление страха для уверенной езды на трассе.</p>
+                        <a href="#" class="card-link">Читать далее →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="safety-section">
+        <div class="container">
+            <h2 class="section-title">Безопасность на <span>Трассе</span></h2>
+            <div class="safety-grid">
+                <div class="safety-image">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600" alt="Экипировка мотокросса">
+                    <div style="margin-top: 25px;">
+                        <h3 style="margin-bottom: 15px;">Полное руководство по выбору экипировки</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 20px;">Выбор правильной защитной экипировки — это не просто рекомендация, это необходимость. Шлем, очки, перчатки, защита груди и спины помогут обеспечить максимальную безопасность и комфорт.</p>
+                        <a href="#" class="btn btn-outline">Подробнее об экипировке</a>
+                    </div>
+                </div>
+                <div class="safety-tips">
+                    <div class="tip-item">
+                        <div class="tip-icon">🪖</div>
+                        <div class="tip-content">
+                            <h4>Всегда носите шлем</h4>
+                            <p>Шлем — это самая важная защита. Убедитесь, что он правильно сидит и соответствует стандартам безопасности.</p>
+                        </div>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-icon">🏍️</div>
+                        <div class="tip-content">
+                            <h4>Проверяйте мотоцикл</h4>
+                            <p>Перед каждой поездкой убедитесь, что ваш мотоцикл в идеальном техническом состоянии.</p>
+                        </div>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-icon">⚠️</div>
+                        <div class="tip-content">
+                            <h4>Не спешите</h4>
+                            <p>Прогрессируйте в своём темпе, постепенно увеличивая скорость и сложность. Спешка часто приводит к ошибкам.</p>
+                        </div>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-icon">👥</div>
+                        <div class="tip-content">
+                            <h4>Тренируйтесь с инструктором</h4>
+                            <p>Опытный наставник поможет избежать типичных ошибок начинающих и ускорит ваш прогресс.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Рекомендации для <span>Новичков</span></h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Новичок в мотокроссе">
+                </div>
+                <div class="about-text">
+                    <h3>С чего начать?</h3>
+                    <p>Начните с поиска мотошколы рядом с вашим домом или местом работы. Опытные инструкторы помогут освоить базовые навыки управления.</p>
+                    
+                    <h3 style="margin-top: 25px;">Какой мотоцикл выбрать?</h3>
+                    <p>Для начинающих райдеров рекомендуется кроссовый мотоцикл с объемом двигателя 125-250 куб.см. Обязательно проконсультируйтесь с продавцом или инструктором.</p>
+                    
+                    <h3 style="margin-top: 25px;">Как найти хорошего тренера?</h3>
+                    <p>Ищите тренера с опытом работы с начинающими, который сможет адаптировать программу под ваш уровень. Отзывы и рекомендации — отличный способ найти подходящего специалиста.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Советы по выбору <span>техники</span></h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Как выбрать питбайк для новичка?
+                    </div>
+                    <div class="faq-answer">
+                        Для начинающих райдеров рекомендуется выбирать питбайки с объемом двигателя 90-125 куб.см. Обратите внимание на удобство посадки, качество сборки и возможность регулировки высоты сиденья.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Что учесть при выборе для опытного райдера?
+                    </div>
+                    <div class="faq-answer">
+                        Опытным гонщикам стоит обратить внимание на мощность двигателя, качество подвески и возможности для тюнинга. Питбайки с двигателем 150+ куб.см подойдут для агрессивной езды.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Основы обслуживания питбайка
+                    </div>
+                    <div class="faq-answer">
+                        Регулярно проверяйте уровень масла, состояние цепи и натяжение. После каждой поездки осматривайте тормоза и подвеску. Меняйте масло согласно рекомендациям производителя.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Безопасность и защитная экипировка
+                    </div>
+                    <div class="faq-answer">
+                        Обязательный минимум: шлем, защитные очки, перчатки, наколенники, налокотники и защита спины. Для профессиональных гонок рекомендуется полный комплект защитной экипировки.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Не пропустите новые советы и новости!</h2>
+                <p>Подпишитесь на нашу рассылку, чтобы получать эксклюзивные материалы и быть в курсе событий в мире мотоспорта</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ваш email" required>
+                    <button type="submit" class="btn">Подписаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>MX Академия</h4>
+                    <p>Ваш путеводитель в мир мотокросса. Советы, новости и события для настоящих любителей мотоспорта.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <a href="index.html">Главная</a>
+                    <a href="guide.html">Советы</a>
+                    <a href="history.html">История</a>
+                    <a href="models.html">Модели</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Политика</h4>
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>info@mxacademy.ru</p>
+                    <p>+7 (999) 123-45-67</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 MX Академия. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('main-nav').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

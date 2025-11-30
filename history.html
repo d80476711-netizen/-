@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoHistory - История мотокросса</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MH</div>
+                <span>MotoHistory</span>
+            </a>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="guide.html">Советы</a></li>
+                    <li><a href="history.html" class="active">История</a></li>
+                    <li><a href="models.html">Модели</a></li>
+                </ul>
+            </nav>
+            <a href="guide.html" class="nav-btn">Начать обучение</a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 60vh; background: linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.5) 100%), url('https://images.unsplash.com/photo-1558981359-219d6364c9c8?w=1920') center/cover no-repeat;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Мотокросс: От истоков <span>до легенд</span></h1>
+                <p>Исследуйте захватывающую историю мотокросса — от первых гонок до современных соревнований. Узнайте о самых спортсменах, новаторских технологиях и незабываемых моментах, которые сформировали этот удивительный вид спорта.</p>
+                <a href="#timeline" class="btn btn-primary">Узнать больше</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="news-section">
+        <div class="container">
+            <h2 class="section-title">Этапы Развития <span>Мотокросса</span></h2>
+            <div class="history-grid">
+                <div class="history-card">
+                    <div class="history-card-image">
+                        <img src="https://images.unsplash.com/photo-1558981359-219d6364c9c8?w=500" alt="Ранние годы мотокросса">
+                    </div>
+                    <div class="history-card-content">
+                        <h4>Ранние годы (1900-1950-е)</h4>
+                        <p>Мотокросс возник в Великобритании из мотоциклетных гонок 20 века. Первые соревнования были еще не такими безумными, как сегодня, ибо скорости были небольшими. К 1950-м годам сформировались первые профессиональные соревнования и правила.</p>
+                    </div>
+                </div>
+                <div class="history-card">
+                    <div class="history-card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500" alt="Золотой период мотокросса">
+                    </div>
+                    <div class="history-card-content">
+                        <h4>Золотой период (1960-1990-е)</h4>
+                        <p>В этот период мотокросс стал чрезвычайно популярным в Европе и США. Появились первые звезды этого вида спорта, такие как Роджер ДеКостер, а технологии совершенствования мотоциклов двигались вперед семимильными шагами.</p>
+                    </div>
+                </div>
+                <div class="history-card">
+                    <div class="history-card-image">
+                        <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500" alt="Современный мотокросс">
+                    </div>
+                    <div class="history-card-content">
+                        <h4>Современность и инновации (1990-наше время)</h4>
+                        <p>Спорт продолжает развиваться с появлением новых технологий, таких как электрические двух- и четырехтактные двигателя и усовершенствованные подвески. Мотокросс стал глобальным явлением с чемпионатами и медиаосвещением по всему миру.</p>
+                    </div>
+                </div>
+                <div class="history-card">
+                    <div class="history-card-image">
+                        <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=500" alt="Будущее мотокросса">
+                    </div>
+                    <div class="history-card-content">
+                        <h4>Будущее мотокросса</h4>
+                        <p>Электрические мотоциклы, виртуальные симуляторы и устойчивые практики прокладывают путь для будущего мотокросса. Обещает стать ещё более зрелищными и технологичными для спортсменов и фанатов.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Легендарные <span>Мотокроссмены</span></h2>
+            <div class="riders-grid">
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" alt="Стефан Эвертс">
+                    </div>
+                    <h4>Стефан Эвертс</h4>
+                    <p>10-кратный чемпион мира по мотокроссу. Известный своей стабильностью и надежностью. Легенда бельгийского мотоспорта.</p>
+                </div>
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Рики Кармайкл">
+                    </div>
+                    <h4>Рики Кармайкл</h4>
+                    <p>Один из самых доминирующих американских мотокроссменов. Известен своей скоростью и агрессивным стилем езды.</p>
+                </div>
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200" alt="Тони Кайроли">
+                    </div>
+                    <h4>Тони Кайроли</h4>
+                    <p>9-кратный чемпион AMA. По праву считается одним из Бобби Ханной одним из величайших одной эры мотокросса.</p>
+                </div>
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200" alt="Роджер ДеКостер">
+                    </div>
+                    <h4>Роджер ДеКостер</h4>
+                    <p>Бельгийский гонщик по мотокроссу. Его стиль и достижения навеки изменили облик спорта в 1970-х годах.</p>
+                </div>
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=200" alt="Джеймс Стюарт">
+                    </div>
+                    <h4>Джеймс Стюарт</h4>
+                    <p>Известен своим захватывающим стилем езды и быстрой атакой на сложнейших треках мотокросса в истории.</p>
+                </div>
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200" alt="Райан Дайджен">
+                    </div>
+                    <h4>Райан Дайджен</h4>
+                    <p>Один из самых успешных современных мотокроссменов. Дважды чемпион мира и кумир молодого поколения гонщиков.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="safety-section">
+        <div class="container">
+            <h2 class="section-title">Значимые <span>События</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">1957</div>
+                    <div class="timeline-content">
+                        <h4>Первый чемпионат мира по мотокроссу</h4>
+                        <p>В 1957 году был проведен первый официальный чемпионат мира под эгидой FIM, закрепив статус мотокросса как признанного международного спорта.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">1966</div>
+                    <div class="timeline-content">
+                        <h4>Первая гонка в США</h4>
+                        <p>В 1966 году первая крупная гонка мотокросса была проведена в США, marking the beginning of the sport's immense popularity in America.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">1972</div>
+                    <div class="timeline-content">
+                        <h4>Основание серии AMA Pro Motocross</h4>
+                        <p>В 1972 году была основана профессиональная серия по мотокроссу AMA (American Motorcyclist Association), ставшая одной из самых престижных в мире.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">1990-е</div>
+                    <div class="timeline-content">
+                        <h4>Эра четырехтактных двигателей</h4>
+                        <p>Переход на мотоциклы с четырехтактными двигателями значительно изменил динамику гонок, сделав их более быстрыми и требовательными к технологиям.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Узнавайте больше об истории мотокросса</h2>
+                <p>Подпишитесь на рассылку и получайте интересные факты о развитии мотоспорта</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ваш email" required>
+                    <button type="submit" class="btn">Подписаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>MotoHistory</h4>
+                    <p>Исследуйте богатую историю мотокросса — от истоков до современности.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Разделы</h4>
+                    <a href="index.html">Главная</a>
+                    <a href="guide.html">Советы</a>
+                    <a href="history.html">История</a>
+                    <a href="models.html">Модели</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Спортсмены</h4>
+                    <a href="#">Легенды</a>
+                    <a href="#">Современные звезды</a>
+                    <a href="#">Интервью</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>history@motohistory.ru</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 MotoHistory. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('main-nav').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

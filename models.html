@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PitBike Masters - Модели питбайков</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon" style="background: var(--accent-orange);">PB</div>
+                <span>PitBike Masters</span>
+            </a>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="guide.html">Советы</a></li>
+                    <li><a href="history.html">История</a></li>
+                    <li><a href="models.html" class="active">Модели</a></li>
+                </ul>
+            </nav>
+            <a href="guide.html" class="nav-btn">Войти</a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <section class="hero" style="min-height: 50vh; background: linear-gradient(135deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.7) 100%), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920') center/cover no-repeat;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Откройте для себя мир <span>питбайков</span></h1>
+                <p>Погрузитесь в захватывающий мир питбайков с нашим подробным руководством. Откройте для себя популярные модели, сравните технические характеристики и получите экспертные советы по выбору идеального байка для ваших приключений.</p>
+                <a href="#models" class="btn btn-outline">Смотреть модели</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="news-section">
+        <div class="container">
+            <h2 class="section-title">Популярные <span>Модели</span></h2>
+            <div class="models-grid">
+                <div class="model-card">
+                    <div class="model-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);">
+                        <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=400" alt="KAYO K2 250 MX" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="model-info">
+                        <div class="model-name">KAYO K2 250 MX</div>
+                        <div class="model-specs">250 куб. см, одноцилиндровый, 4-тактный</div>
+                        <div class="model-tags">
+                            <span class="tag highlight">Мощный мотор</span>
+                            <span class="tag">Профессиональный</span>
+                        </div>
+                        <a href="#" class="btn btn-outline" style="width: 100%; text-align: center;">Подробнее</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);">
+                        <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=400" alt="APOLLO RFZ OPEN 150" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="model-info">
+                        <div class="model-name">APOLLO RFZ OPEN 150</div>
+                        <div class="model-specs">150 куб. см, одноцилиндровый, 4-тактный</div>
+                        <div class="model-tags">
+                            <span class="tag">Стандарт</span>
+                            <span class="tag highlight">Универсальный</span>
+                        </div>
+                        <a href="#" class="btn btn-outline" style="width: 100%; text-align: center;">Подробнее</a>
+                    </div>
+                </div>
+                <div class="model-card">
+                    <div class="model-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);">
+                        <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=400" alt="JMC 125 MX" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="model-info">
+                        <div class="model-name">JMC 125 MX</div>
+                        <div class="model-specs">125 куб. см, одноцилиндровый, 4-тактный</div>
+                        <div class="model-tags">
+                            <span class="tag highlight">Новичкам</span>
+                            <span class="tag">Экономичный</span>
+                        </div>
+                        <a href="#" class="btn btn-outline" style="width: 100%; text-align: center;">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Характеристики <span>Двигателей</span></h2>
+            <div style="overflow-x: auto;">
+                <table class="specs-table">
+                    <thead>
+                        <tr>
+                            <th>Модель</th>
+                            <th>Двигатель</th>
+                            <th>Объем</th>
+                            <th>Мощность</th>
+                            <th>Охлаждение</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong style="color: var(--accent-orange);">KAYO K2 250 MX</strong></td>
+                            <td>250 куб. см, одноцилиндровый, 4-тактный</td>
+                            <td>250 куб. см</td>
+                            <td>21 л.с.</td>
+                            <td>Воздушное</td>
+                        </tr>
+                        <tr>
+                            <td><strong style="color: var(--accent-orange);">APOLLO RFZ OPEN 150</strong></td>
+                            <td>150 куб. см, одноцилиндровый, 4-тактный</td>
+                            <td>150 куб. см</td>
+                            <td>12 л.с.</td>
+                            <td>Воздушное</td>
+                        </tr>
+                        <tr>
+                            <td><strong style="color: var(--accent-orange);">JMC 125 MX</strong></td>
+                            <td>125 куб. см, одноцилиндровый, 4-тактный</td>
+                            <td>125 куб. см</td>
+                            <td>10 л.с.</td>
+                            <td>Воздушное</td>
+                        </tr>
+                        <tr>
+                            <td><strong style="color: var(--accent-orange);">BSE M4 190</strong></td>
+                            <td>190 куб. см, одноцилиндровый, 4-тактный</td>
+                            <td>190 куб. см</td>
+                            <td>15 л.с.</td>
+                            <td>Масляное</td>
+                        </tr>
+                        <tr>
+                            <td><strong style="color: var(--accent-orange);">BSE PH10 D40 125</strong></td>
+                            <td>125 куб. см, одноцилиндровый, 4-тактный</td>
+                            <td>125 куб. см</td>
+                            <td>8 л.с.</td>
+                            <td>Воздушное</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">Таблица <span>Сравнения</span></h2>
+            <div style="overflow-x: auto;">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Модель</th>
+                            <th>Двигатель</th>
+                            <th>Мощность</th>
+                            <th>Подвеска</th>
+                            <th>Цена</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Kayo K2 250 MX</td>
+                            <td>250 куб. см</td>
+                            <td>21 л.с.</td>
+                            <td>Телескопическая вилка, моноамортизатор</td>
+                            <td class="price">324 000 ₽</td>
+                        </tr>
+                        <tr>
+                            <td>Apollo RFZ Open 150</td>
+                            <td>150 куб. см</td>
+                            <td>12 л.с.</td>
+                            <td>Перевернутая вилка, моноамортизатор</td>
+                            <td class="price">84 000 ₽</td>
+                        </tr>
+                        <tr>
+                            <td>JMC 125 MX</td>
+                            <td>125 куб. см</td>
+                            <td>10 л.с.</td>
+                            <td>Обычная вилка, моноамортизатор</td>
+                            <td class="price">70 000 ₽</td>
+                        </tr>
+                        <tr>
+                            <td>BSE X-Pro RD</td>
+                            <td>190 куб. см</td>
+                            <td>15 л.с.</td>
+                            <td>Регулируемая, задний маятник</td>
+                            <td class="price">95 000 ₽</td>
+                        </tr>
+                        <tr>
+                            <td>BSE PH10 D40 125</td>
+                            <td>125 куб. см</td>
+                            <td>8 л.с.</td>
+                            <td>Телескопическая вилка, задний амортизатор</td>
+                            <td class="price">62 000 ₽</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Советы по выбору <span>техники</span></h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Как выбрать питбайк для новичка?
+                    </div>
+                    <div class="faq-answer">
+                        Для начинающих райдеров рекомендуется выбирать питбайки с объемом двигателя 90-125 куб.см. Обратите внимание на удобство посадки, качество сборки и возможность регулировки высоты сиденья. Также важно приобретать технику известных брендов с хорошей сервисной поддержкой.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Что учесть при выборе для опытного райдера?
+                    </div>
+                    <div class="faq-answer">
+                        Опытным гонщикам стоит обратить внимание на мощность двигателя, качество подвески и возможности для тюнинга. Питбайки с двигателем 150+ куб.см подойдут для агрессивной езды и профессиональных соревнований.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Основы обслуживания питбайка
+                    </div>
+                    <div class="faq-answer">
+                        Регулярно проверяйте уровень масла, состояние цепи и натяжение. После каждой поездки осматривайте тормоза и подвеску. Меняйте масло согласно рекомендациям производителя — обычно каждые 15-20 моточасов или после каждого серьезного заезда.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Безопасность и защитная экипировка
+                    </div>
+                    <div class="faq-answer">
+                        Обязательный минимум: шлем, защитные очки, перчатки, наколенники, налокотники и защита спины. Для профессиональных гонок рекомендуется полный комплект защитной экипировки включая специальные ботинки и «черепаху».
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Получайте обновления о новых моделях!</h2>
+                <p>Подпишитесь на рассылку и первыми узнавайте о новинках мира питбайков</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ваш email" required>
+                    <button type="submit" class="btn">Подписаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>PitBike Masters</h4>
+                    <p>Ваш гид в мире питбайков — модели, характеристики и экспертные советы.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Разделы</h4>
+                    <a href="index.html">Главная</a>
+                    <a href="guide.html">Советы</a>
+                    <a href="history.html">История</a>
+                    <a href="models.html">Модели</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Модели</h4>
+                    <a href="#">KAYO</a>
+                    <a href="#">APOLLO</a>
+                    <a href="#">BSE</a>
+                    <a href="#">JMC</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>sales@pitbikemasters.ru</p>
+                    <p>+7 (999) 765-43-21</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 PitBike Masters. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('main-nav').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

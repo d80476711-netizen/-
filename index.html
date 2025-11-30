@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoXtreme - Зажги свою страсть к мотокроссу</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MX</div>
+                <span>MotoXtreme</span>
+            </a>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="guide.html">Советы</a></li>
+                    <li><a href="history.html">История</a></li>
+                    <li><a href="models.html">Модели</a></li>
+                </ul>
+            </nav>
+            <a href="guide.html" class="nav-btn">Начать обучение</a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Зажги свою <span>страсть</span> к мотокроссу</h1>
+                <p>Исследуйте мир скорости, адреналина и свободы! Присоединяйтесь к сообществу настоящих любителей мотоспорта.</p>
+                <a href="guide.html" class="btn btn-primary">Найти события</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">О <span>Motocross Extreme</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Миссия и Видение</h3>
+                    <p>Motocross Extreme стремится объединить мировое сообщество любителей мотокросса, предоставляя качественный контент и эксклюзивный доступ к событиям, которые вдохновляют каждого гонщика.</p>
+                    <p>Мы создаем пространство, где новички могут найти актуальную информацию, где эксперты могут найти последние обновления, и где гонщики всех уровней могут общаться друг с другом.</p>
+                    <a href="history.html" class="btn btn-outline">Узнать больше</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=600" alt="Мотокросс">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">Последние <span>Новости</span></h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=500" alt="Новости мотокросса">
+                    </div>
+                    <div class="card-content">
+                        <h3>Новый сезон гонок по всему миру</h3>
+                        <p>Представляем вам самые захватывающие соревнования этого сезона. Следите за обновлениями и не пропустите главные события.</p>
+                        <a href="#" class="card-link">Читать далее →</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=500" alt="Трассы мотокросса">
+                    </div>
+                    <div class="card-content">
+                        <h3>Трасса года: лучшие места для гонок</h3>
+                        <p>Обзор самых интересных трасс, которые обязательно стоит посетить каждому любителю мотокросса в этом году.</p>
+                        <a href="#" class="card-link">Читать далее →</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500" alt="Подготовка к гонке">
+                    </div>
+                    <div class="card-content">
+                        <h3>Подготовка к гонке: советы от профессионалов</h3>
+                        <p>Узнайте секреты от мастеров мотоспорта — как правильно готовиться к соревнованиям и достигать лучших результатов.</p>
+                        <a href="guide.html" class="card-link">Читать далее →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="events-section">
+        <div class="container">
+            <h2 class="section-title">Предстоящие <span>События</span></h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-bottom: 40px;">Не пропустите самые захватывающие гонки и фестивали мотокросса по всему миру</p>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">15 ДЕКАБРЯ 2024</div>
+                    <h4>Большой кубок москвы</h4>
+                    <p>📍 Москва, Россия</p>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">22 ЯНВАРЯ 2025</div>
+                    <h4>Чемпионат на зимних склонах</h4>
+                    <p>📍 Сочи, Россия</p>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">10 МАРТА 2025</div>
+                    <h4>Первый этап чемпионата</h4>
+                    <p>📍 Санкт-Петербург</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="riders-section">
+        <div class="container">
+            <h2 class="section-title">Наши <span>Герои</span></h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-bottom: 40px;">Познакомьтесь с легендами мотокросса — гонщиками, которые вдохновляют будущих чемпионов</p>
+            <div class="riders-grid">
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" alt="Алексей Соколов">
+                    </div>
+                    <h4>Алексей Соколов</h4>
+                    <p>Многократный чемпион России по мотокроссу</p>
+                </div>
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" alt="Елена Смирнова">
+                    </div>
+                    <h4>Елена Смирнова</h4>
+                    <p>Первая женщина-чемпион в истории российского мотокросса</p>
+                </div>
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Максим Калашников">
+                    </div>
+                    <h4>Максим Калашников</h4>
+                    <p>Восходящая звезда международных соревнований</p>
+                </div>
+                <div class="rider-card">
+                    <div class="rider-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200" alt="Ольга Волкова">
+                    </div>
+                    <h4>Ольга Волкова</h4>
+                    <p>Тренер сборной и бывший чемпион мира</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Не пропустите новые советы и новости!</h2>
+                <p>Подпишитесь на нашу рассылку, чтобы получать эксклюзивные материалы</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Ваш email адрес" required>
+                    <button type="submit" class="btn">Подписаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>MotoXtreme</h4>
+                    <p>Ваш путеводитель в мир мотокросса. Советы, новости и события для настоящих любителей мотоспорта.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Быстрые ссылки</h4>
+                    <a href="index.html">Главная</a>
+                    <a href="guide.html">Советы</a>
+                    <a href="history.html">История</a>
+                    <a href="models.html">Модели</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>info@motoxpress.ru</p>
+                    <p>+7 (999) 123-45-67</p>
+                    <p>Москва, Россия</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Социальные сети</h4>
+                    <div class="social-links">
+                        <a href="#">VK</a>
+                        <a href="#">TG</a>
+                        <a href="#">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 MotoXtreme. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('main-nav').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
